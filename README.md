@@ -50,7 +50,7 @@ flowchart LR
 
 ### 1. FastAPI basics
 - [x] FastAPI project managed with uv
-- [ ] Document metadata CRUD with Pydantic, stored in memory
+- [x] Document metadata CRUD with Pydantic, stored in memory
 - [ ] Dependency injection, settings and error handling
 - [ ] API tests, Ruff and mypy
 
