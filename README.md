@@ -52,7 +52,7 @@ flowchart LR
 - [x] FastAPI project managed with uv
 - [x] Document metadata CRUD with Pydantic, stored in memory
 - [ ] Dependency injection, settings and error handling
-- [ ] App split into routers, schemas and dependencies
+- [x] App split into routers, schemas and dependencies
 - [ ] API tests, Ruff and mypy
 
 ### 2. Persistence
