@@ -1,8 +1,9 @@
 from typing import Annotated
 from uuid import UUID
 
-from fastapi import Depends, HTTPException, status
+from fastapi import Depends
 
+from app.exceptions import DocumentNotFoundError
 from app.schemas import Document
 
 documents: dict[UUID, Document] = {}
@@ -21,10 +22,8 @@ async def find_document(
 ) -> Document:
     try:
         return store[document_id]
-    except KeyError:
-        raise HTTPException(
-            status_code=status.HTTP_404_NOT_FOUND, detail="Document not found"
-        )
+    except KeyError as ke:
+        raise DocumentNotFoundError(document_id) from ke
 
 
 DocumentById = Annotated[Document, Depends(find_document)]
