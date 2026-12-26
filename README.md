@@ -53,7 +53,7 @@ flowchart LR
 - [x] Document metadata CRUD with Pydantic, stored in memory
 - [x] Dependency injection, settings and error handling
 - [x] App split into routers, schemas and dependencies
-- [ ] API tests, Ruff and mypy
+- [x] API tests, Ruff and mypy
 
 ### 2. Persistence
 - [ ] Docker Compose with PostgreSQL

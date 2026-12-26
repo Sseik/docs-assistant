@@ -10,8 +10,8 @@ class DocumentCreate(BaseModel):
 
 
 class DocumentUpdate(BaseModel):
-    # title can be None only when it's unset so it can be excluded
-    title: str = Field(default=None, min_length=1)
+    # "" only means "not sent"; exclude_unset removes it before saving
+    title: str = Field(default="", min_length=1)
     description: str | None = Field(default=None)
 
 
