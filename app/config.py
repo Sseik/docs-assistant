@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env")
 
     app_name: str = "Docs Assistant"
-    environment: Literal["development", "production"] = "development"
+    environment: Literal["development", "production", "test"] = "development"
 
 
 @lru_cache
